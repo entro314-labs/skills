@@ -4,6 +4,7 @@
 
 ### Added
 
+- `seo` plugin with eleven skills: `seo-strategy-and-audit`, `technical-seo`, `on-page-seo-meta-tags`, `structured-data-schema`, `keyword-research-serp-analysis`, `seo-content-writing`, `links-and-authority`, `local-international-seo`, `programmatic-seo`, `search-performance-monitoring` and `generative-engine-optimization`. Strategy and site audit are one skill, link building sits with internal linking and domain trust, and the skills agree on URL length (not a ranking factor; about 100+ characters is a readability warning), the load-time grade cap (LCP over 10 s caps at D) and a single single-page scoring rubric.
 - Claude Code plugin marketplace (`entro314-labs`) so skills install with `/plugin install <skill>@entro314-labs`.
 - `ui-declutter` skill.
 - `brand-writing` plugin with six skills: `positioning-messaging`, `brand-voice`, `copywriting`, `landing-page-copy`, `copy-editing` and `ux-writing`.
@@ -16,6 +17,7 @@
 
 ### Changed
 
+- `generative-engine-optimization` absorbs a second GEO skill: AI crawler robots policy and llms.txt get their own references, platform notes are added, and blocking a training-only crawler (such as `GPTBot`) no longer counts as losing AI search visibility. The skill's `name` now matches its folder.
 - `brand-writing` skills absorb six overlapping skills, so each writing request has one skill to load: `positioning-and-value-propositions` into `positioning-messaging`, `brand-voice-and-storytelling` into `brand-voice`, `copywriting-principles-and-frameworks` into `copywriting`, `landing-and-website-page-copy` into `landing-page-copy`, `copy-editing-and-review` into `copy-editing` and `ux-microcopy-and-ux-writing` into `ux-writing`. Each topic now has one home: brand, founder and origin stories are in `brand-voice`; voice-of-customer research and the customer-as-hero script are in `positioning-messaging`; page blueprints are in `landing-page-copy`; editing, readability and scoring are in `copy-editing`.
 - `crete` 1.1.1: the plugin carries a display name, "Athens to Crete", so it is listed by its name where plugins are shown.
 - `design-specs`: specs now target Next.js 16, React 19, TypeScript 7, Tailwind CSS 4 (CSS `@theme` blocks instead of `tailwind.config`), Motion 14 (`motion/react`, replacing `framer-motion`), Lenis 1.3 (`lenis`, replacing `@studio-freight/lenis`) and GSAP 3.15. `SKILL.md` is now a style picker and the only place package versions are written; the specs name packages without versions. Each style has its own folder under `references/styles/` with a `brief.md`, an `index.md` entry point and the full specification split into parts (`tokens.md`, `motion.md`, `components.md`, `sections.md`, `page.md`), replacing the single 1,000-2,800 line files and the combined master prompts file. Each colour value is now written once per spec, in the Tailwind theme. The three overlapping layout notes are merged into `technique-checklist.md`, and the two prompting notes and the prompt index into `prompting-notes.md`.

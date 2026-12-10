@@ -50,6 +50,25 @@
       ]
     },
     {
+      "name": "seo",
+      "description": "Eleven SEO skills: strategy and scored audits, technical SEO, on-page and meta tags, structured data, keyword research, SEO content, links and authority, local and international, programmatic pages, search performance monitoring and AI answer-engine optimization.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/seo-strategy-and-audit",
+        "./skills/technical-seo",
+        "./skills/on-page-seo-meta-tags",
+        "./skills/structured-data-schema",
+        "./skills/keyword-research-serp-analysis",
+        "./skills/seo-content-writing",
+        "./skills/links-and-authority",
+        "./skills/local-international-seo",
+        "./skills/programmatic-seo",
+        "./skills/search-performance-monitoring",
+        "./skills/generative-engine-optimization"
+      ]
+    },
+    {
       "name": "remotion",
       "description": "Eight skills for making videos in React with Remotion: core practices, project conventions, transitions, maps, explainer videos, promo videos, product films and rendering.",
       "source": "./",

@@ -23,6 +23,24 @@ Six writing skills that install together as the `brand-writing` plugin. Intended
 | [copy-editing](skills/copy-editing/SKILL.md) | Edits, scores and reviews existing copy: seven focused passes, a readability scorer, a page rubric and review reports. |
 | [ux-writing](skills/ux-writing/SKILL.md) | Interface text: buttons, labels, errors, empty states, forms, notifications and onboarding, plus accessibility, localization and UX style guides. |
 
+### seo
+
+Eleven SEO skills that install together as the `seo` plugin. Start with `seo-strategy-and-audit`; it routes to the others.
+
+| Skill | What it does |
+| --- | --- |
+| [seo-strategy-and-audit](skills/seo-strategy-and-audit/SKILL.md) | Entry point: how search works, diagnosis order, priorities, E-E-A-T and spam policy, planning by site type, KPIs, and a scored 0-100 site audit with grade caps and a report template. |
+| [technical-seo](skills/technical-seo/SKILL.md) | Crawlability, indexability, robots.txt, sitemaps, canonicals, redirects, migrations, Core Web Vitals, JavaScript rendering and server-log analysis. |
+| [on-page-seo-meta-tags](skills/on-page-seo-meta-tags/SKILL.md) | Titles, meta descriptions, headings, Open Graph and X cards, image SEO, single-page audit scoring and a pre-publish check for markdown posts. |
+| [structured-data-schema](skills/structured-data-schema/SKILL.md) | schema.org JSON-LD: choosing types, required fields, @graph linking, rich-result eligibility, templates and validation. |
+| [keyword-research-serp-analysis](skills/keyword-research-serp-analysis/SKILL.md) | Keyword discovery, intent, clustering, difficulty and priority scoring, SERP analysis and competitor content gaps. |
+| [seo-content-writing](skills/seo-content-writing/SKILL.md) | Briefs, drafting and QA for posts, guides, comparison and alternatives pages, with E-E-A-T, information gain and fact verification. |
+| [links-and-authority](skills/links-and-authority/SKILL.md) | Internal link architecture, orphan pages and click depth, link building and digital PR, and domain trust audits. |
+| [local-international-seo](skills/local-international-seo/SKILL.md) | NAP, Google Business Profile, location and service-area pages, LocalBusiness schema, hreflang and international site structure. |
+| [programmatic-seo](skills/programmatic-seo/SKILL.md) | Template pages at scale: opportunity and data checks, playbooks, URL patterns, internal linking, quality gates and index-bloat control. |
+| [search-performance-monitoring](skills/search-performance-monitoring/SKILL.md) | Search Console and rank-tracking analysis: period comparisons, drops, content decay, cannibalization, CTR opportunities and indexing reports. |
+| [generative-engine-optimization](skills/generative-engine-optimization/SKILL.md) | Getting cited by AI answer engines: AI crawler policy, llms.txt, passage structure, entity clarity, evidence, and citation audits and monitoring. |
+
 ### remotion
 
 Eight skills for making videos in React with [Remotion](https://www.remotion.dev) (v4+), installed together as the `remotion` plugin. `remotion-core` is the core; the others build on it. Remotion has its own license terms for company use.
@@ -226,6 +244,7 @@ Add the marketplace once, then install the plugins you want:
 /plugin install ux-joy-audit@entro314-labs
 /plugin install socratic-method@entro314-labs
 /plugin install brand-writing@entro314-labs
+/plugin install seo@entro314-labs
 /plugin install remotion@entro314-labs
 /plugin install crete@entro314-labs
 /plugin install codebase-analysis@entro314-labs
@@ -245,6 +264,7 @@ claude plugin install ui-declutter@entro314-labs
 claude plugin install ux-joy-audit@entro314-labs
 claude plugin install socratic-method@entro314-labs
 claude plugin install brand-writing@entro314-labs
+claude plugin install seo@entro314-labs
 claude plugin install remotion@entro314-labs
 claude plugin install crete@entro314-labs
 claude plugin install codebase-analysis@entro314-labs
