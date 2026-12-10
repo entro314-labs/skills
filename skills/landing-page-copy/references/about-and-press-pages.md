@@ -9,7 +9,7 @@ Essential elements:
 | Element | Content |
 |---|---|
 | Company overview | Who, what, where, when, why, how, in a short opening |
-| Origin story | The problem that started it; a specific moment; why the founders |
+| Origin story | The problem that started it; a specific moment; why the founders (writing the story itself: `brand-voice`) |
 | Team | Photos, names, roles, one line of relevant background each |
 | Mission and values | Concrete behaviours, not adjectives; tie to customer outcomes |
 | Visuals | Real photos or video of the team, office or work |
@@ -45,7 +45,7 @@ For independent designer, handmade or small-batch brands where origin and craft 
 - Navigation: at least one link to the brand narrative in the header; keep main nav to 4-6 items and group Story, Process and Sustainability under one "Brand" item if all exist; footer carries About, Contact, FAQ, Sustainability. The homepage hero or first scroll links to the story or the collection.
 - Cross-link so the narrative flows: About -> Story -> Process -> collection. Add an optional "From the designer" line on product pages linking to Story or Process.
 - Labels: plain and brand-aligned ("Our Story", "How It's Made"). Use real studio and process photography, not stock.
-- Non-fashion craft categories reuse the same structure with the domain swapped. For founder story copy and placement lengths see `copywriting/brand-voice-and-storytelling`; this section covers page structure only.
+- Non-fashion craft categories reuse the same structure with the domain swapped. Founder and origin story copy and placement lengths: `brand-voice`; this section covers page structure only.
 
 ## Press-coverage: page or section?
 
