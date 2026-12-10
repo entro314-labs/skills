@@ -41,7 +41,8 @@ Sensitive domains (health, finance, legal, safety): use conservative wording ("m
 
 ## Evidence attachment (how to cite on the page)
 
-- Cite inline next to the claim: `According to [Publisher], [claim] ([year]).` with a link to the primary source.
+- Cite inline next to the claim: `According to [Publisher], [claim] ([year]).` with a link to the primary source. Own data: say so ("In our 2025 survey of N respondents...") and state method and timeframe.
+- Expert quotes carry a claim or data point, with full name, title and organization. Replace "experts say" with the named source.
 - Prefer the original dataset or report over a blog summarizing it.
 - Time-anchor volatile numbers; split multi-claim sentences so each claim has its own source.
 - Keep a sources section with title, publisher, date, and access date for key claims.
@@ -65,3 +66,5 @@ If a full rewrite is requested, present the report first, then the revised text.
 | C3 | "The market grew 40% last year" | numeric-statistic | partially_verified | Agency report shows 31% for EU only, 2023 | agency domain, 2024 |
 
 Revision: "In the EU, the market grew 31% in 2023 (agency name)."
+
+Draft-stage `{{VERIFY}}` placeholder tags, source tiers and external link verification for articles: `seo-content-writing`.
