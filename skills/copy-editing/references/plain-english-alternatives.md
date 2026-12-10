@@ -1,6 +1,6 @@
 # Plain English Alternatives
 
-Replace complex or pompous words with plain English alternatives.
+Replace complex or pompous words with plain English alternatives. A plain-English table is a style choice, not a rule: keep a term when the audience expects it (legal, regulated or technical text). Writing-time language rules and the AI-ism blocklist live in the `copywriting` skill.
 
 Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Government Style Manual (2024), plainlanguage.gov
 
@@ -36,7 +36,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | approximately | about, roughly |
 | ascertain | find out |
 | assistance | help |
-| at the present time | now |
+| at the present time, at this point in time | now |
 | attempt | try |
 | authorise | allow, let |
 
@@ -77,6 +77,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | consult | ask, talk to |
 | consumption | use |
 | currently | now |
+| cutting-edge | new, modern |
 
 ---
 
@@ -112,9 +113,9 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | economical | cheap, good value |
 | eligible | allowed, qualified |
 | elucidate | explain |
-| enable | allow |
+| enable | let, allow |
 | encounter | meet |
-| endeavour | try |
+| endeavour / endeavor | try |
 | enquire | ask |
 | ensure | make sure |
 | entitlement | right |
@@ -167,7 +168,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | if and when | if, when |
 | illustrate | show |
 | immediately | at once, now |
-| implement | carry out, do |
+| implement | set up, carry out, do |
 | imply | suggest |
 | in accordance with | under, following |
 | in addition to | and, also |
@@ -178,13 +179,14 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | in receipt of | receive |
 | in relation to | about |
 | in respect of | about, for |
-| in the event of | if |
+| in the event of, in the event that | if |
 | in the majority of instances | most, usually |
 | in the near future | soon |
 | in view of the fact that | because |
 | inception | start |
 | indicate | show, suggest |
 | inform | tell |
+| innovative | new |
 | initiate | start, begin |
 | insert | put in |
 | instances | cases |
@@ -198,6 +200,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | Complex | Plain Alternative |
 |---------|-------------------|
 | (a) large number of | many |
+| leverage (verb) | use |
 | liaise with | work with, talk to |
 | locality | place, area |
 | locate | find |
@@ -227,7 +230,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | on receipt of | when you get |
 | on the grounds that | because |
 | operate | work, run |
-| optimum | best |
+| optimum, optimal | best |
 | option | choice |
 | otherwise | or |
 | outstanding | unpaid |
@@ -255,6 +258,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | previous | earlier, before |
 | principal | main |
 | prior to | before |
+| prioritise / prioritize | focus on |
 | proceed | go ahead |
 | procure | get |
 | prohibit | ban, stop |
@@ -289,6 +293,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | residence | home |
 | retain | keep |
 | revised | changed, new |
+| robust | strong |
 
 ---
 
@@ -297,6 +302,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | Complex | Plain Alternative |
 |---------|-------------------|
 | scrutinise | examine, check |
+| seamless | smooth |
 | select | choose |
 | solely | only |
 | specified | given, stated |
@@ -304,12 +310,14 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | statutory | legal, by law |
 | subject to | depending on |
 | submit | send, give |
+| subsequent | next |
 | subsequent to | after |
 | subsequently | later |
 | substantial | large, much |
 | sufficient | enough |
 | supplement | add to |
 | supplementary | extra |
+| synergise / synergize | work together |
 
 ---
 
@@ -327,7 +335,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | ultimately | in the end |
 | undertake | agree, do |
 | uniform | same |
-| utilise | use |
+| utilise / utilize | use |
 
 ---
 
@@ -351,26 +359,36 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 
 ## Phrases to Remove Entirely
 
-These phrases often add nothing. Delete them:
+These phrases often add nothing. Delete them, or say the thing directly:
 
 - a total of
-- absolutely
-- actually
 - all things being equal
 - as a matter of fact
+- as previously mentioned (say it again or cut it)
 - at the end of the day
 - at this moment in time
-- basically
 - currently (when "now" or nothing works)
 - I am of the opinion that (use: I think)
 - in due course (use: soon, or say when)
 - in the final analysis
+- it is important to note that
 - it should be understood
 - last but not least
-- obviously
-- of course
-- quite
-- really
+- needless to say
 - the fact of the matter is
+- the fact that (restructure the sentence)
 - to all intents and purposes
-- very
+
+---
+
+## Filler Adverbs and Intensifiers
+
+Cut unless the word changes the meaning: absolutely, actually, basically, certainly, clearly, definitely, essentially, extremely, fairly, genuinely, honestly, incredibly, just, literally, obviously, of course, pretty, quite, rather, really, simply, somewhat, totally, truly, very. The readability scorer counts most of these as filler words.
+
+---
+
+## Structural Cuts
+
+- Optional "that"; "things" and "stuff" (name the thing).
+- Nominalizations: "make a decision" -> "decide"; "provide assistance" -> "help".
+- Passive -> active when the actor matters: "Reports are generated by the tool" -> "The tool generates reports".
