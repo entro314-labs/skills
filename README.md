@@ -16,12 +16,12 @@ Six writing skills that install together as the `brand-writing` plugin. Intended
 
 | Skill | What it does |
 | --- | --- |
-| [positioning-messaging](skills/positioning-messaging/SKILL.md) | Positioning, messaging hierarchy, value propositions, taglines and brand or founder stories. |
-| [brand-voice](skills/brand-voice/SKILL.md) | Develops and documents a brand voice, and keeps it intact in AI-assisted writing. |
-| [copywriting](skills/copywriting/SKILL.md) | Persuasive copy for single assets: ads, emails, headlines, product descriptions and CTAs. |
-| [landing-page-copy](skills/landing-page-copy/SKILL.md) | Whole-page copy for landing, home, pricing and sales pages, section by section. |
-| [copy-editing](skills/copy-editing/SKILL.md) | Improves existing copy in seven focused passes, with a readability scorer. |
-| [ux-writing](skills/ux-writing/SKILL.md) | Interface microcopy: buttons, labels, errors, empty states, forms and notifications. |
+| [positioning-messaging](skills/positioning-messaging/SKILL.md) | Positioning, value propositions (JTBD, Value Proposition Canvas), messaging hierarchy, objection tables, voice-of-customer research and the customer-as-hero messaging script. |
+| [brand-voice](skills/brand-voice/SKILL.md) | Develops, extracts and documents a brand voice, keeps it intact in AI-assisted writing, and writes brand, founder and origin stories. |
+| [copywriting](skills/copywriting/SKILL.md) | Persuasive copy for single assets: ads, emails, headlines, product descriptions, CTAs and cold outreach, with awareness levels and framework selection. |
+| [landing-page-copy](skills/landing-page-copy/SKILL.md) | Whole-page copy for landing, home, pricing, sales, product, About and press pages, section by section, plus conversion audits. |
+| [copy-editing](skills/copy-editing/SKILL.md) | Edits, scores and reviews existing copy: seven focused passes, a readability scorer, a page rubric and review reports. |
+| [ux-writing](skills/ux-writing/SKILL.md) | Interface text: buttons, labels, errors, empty states, forms, notifications and onboarding, plus accessibility, localization and UX style guides. |
 
 ### remotion
 
