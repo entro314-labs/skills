@@ -62,6 +62,12 @@ Fit: which top pains/gains are NOT addressed? ____
 | Gains | "What would an ideal solution look like?" "How do you measure success?" "What would make you look good to your boss or clients?" |
 | Validation | "How important is this, 1-10?" "How are you handling it now?" "What did you try that failed?" "Would you pay, and how much?" |
 
-## Benefit hierarchy and pillars
+## Benefit hierarchy
 
-Benefit hierarchy (functional, emotional, transformational) and messaging pillars are summarised in `SKILL.md`; the pillar table is in `messaging-framework.md`.
+| Level | Answers | Emphasise at |
+|---|---|---|
+| 1 Functional | What it does | Awareness (lead with it) |
+| 2 Emotional | How it feels | Consideration |
+| 3 Transformational | Who the user becomes | Decision (reinforce) |
+
+Messaging pillars built on the top pains and gains: [messaging-framework.md](messaging-framework.md). Rewriting the value prop from emotional, logical and status angles: [value-prop-sharpening.md](value-prop-sharpening.md).

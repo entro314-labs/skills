@@ -7,10 +7,11 @@ Prerequisite: positioning exists. If not, stop and build it first. If personas a
 - Positioning recap (statement, one-liner).
 - 3 messaging pillars:
 
-| Pillar | Positioning basis | Messaging theme |
-|---|---|---|
+| Pillar | Positioning basis | Messaging theme | What we mean | What we don't mean |
+|---|---|---|---|---|
 
-- Voice and tone: attributes, plus words to use and words to avoid. Define in writing.
+Each pillar: headline, 2-3 supporting points, one proof point. It must address a top pain or gain and carry a differentiator. 3 pillars is the default, 5 the maximum.
+- Voice and tone: attributes, plus words to use and words to avoid. Define in writing; full voice development is `brand-voice`.
 
 ## Phase 2: Value propositions
 
@@ -42,6 +43,7 @@ Proof-gap table: gap | plan to obtain. Prioritize by which objections come up mo
 |---|---|---|
 
 - Competitor response table: alternative | their pitch | our response.
+- Consistency kit: "say this / not that" table, internal description script, sales talk track with a "reset" explanation for confused prospects.
 
 ## Phase 5: Channel adaptation
 
@@ -55,7 +57,12 @@ Proof-gap table: gap | plan to obtain. Prioritize by which objections come up mo
 
 ## Objection handling
 
-Categories, response sequence and price reframe: `SKILL.md`. Put the results in the Phase 4 objection table.
+- Categories: price, need, urgency, trust, fit, risk. Prepare the 3-5 that come up most.
+- Response sequence: Acknowledge -> Reframe in customer language -> Provide evidence -> Bridge to value.
+- Price reframe: convert the customer's wasted time into money at their rate and compare it with your cost. Use the customer's real figures, never invented ones.
+- Prioritize proof creation by which objections come up most. Put the results in the Phase 4 objection table.
+
+On-page objection handling and FAQ sections belong to `landing-page-copy`.
 
 ## Messaging-summary output checklist
 

@@ -1,5 +1,7 @@
 # Sharpening a value proposition
 
+Start from the working-form value prop in `SKILL.md` (step 4) and end at the sharpened form below.
+
 Rewrite the existing value prop from three angles, each in 1-2 sentences.
 
 | Angle | Answer | Name explicitly |
@@ -38,9 +40,8 @@ Useful inputs: existing value prop, segment pain points, features and differenti
 
 | Touchpoint | Spec |
 |---|---|
-| Search ad | Short headline and description within the network's current limits (see `copywriting-ad-copywriting`) |
+| Search ad | Short headline and description within the ad network's current character limits; check them before writing (ad formats: `copywriting`) |
 | Homepage hero | One headline, one subheadline, one CTA; you have about 5-7 seconds |
 | Cold email | Subject is a pain or curiosity hook |
 | Sales pitch | Problem -> Solution -> Differentiation -> Proof, about 30 seconds |
 | Onboarding | Welcome message (set expectations) -> first action (quick win) -> aha moment (first experience of core value) |
-

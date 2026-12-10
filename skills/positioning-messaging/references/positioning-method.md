@@ -27,7 +27,7 @@ Sweet spot (target position):
 
 ## Statement checklist
 
-Statement template, the five questions (WHO, WHAT, HOW, WHY, SO WHAT), derived assets (one-liner, elevator pitch, differentiators, target profile, "vs" statement) and the five-check quality test are in `SKILL.md`. Evidence tiers for SO WHAT: Tier 1 number > Tier 2 named change > Tier 3 directional.
+Statement template, the five questions (WHO, WHAT, HOW, WHY, SO WHAT), derived copy primitives (one-liner, elevator pitch, differentiators, target profile, "vs" statement) and the five-check quick test are in `SKILL.md` (workflow steps 3 and 7, "Quick test before delivering"). Evidence tiers for SO WHAT: Tier 1 number > Tier 2 named change > Tier 3 directional.
 
 ## Questions that surface positioning
 
@@ -40,10 +40,11 @@ Statement template, the five questions (WHO, WHAT, HOW, WHY, SO WHAT), derived a
 
 ## Mistakes and self-critique
 
-Common mistakes, the post-draft self-critique and follow-up probes are in `SKILL.md`. Additional pitfalls:
+The common-mistakes table, the post-draft self-critique and follow-up probes are in `SKILL.md`. Additional pitfalls:
 
 - Adjective positioning ("powerful", "easy-to-use") is claimed by every competitor; replace with a specific angle.
 - Over-explaining the problem; plain pattern-matching works better for press and early messaging.
 - Company-centric terms and internal product names; use customer language.
 - Writing copy before positioning: statement and one-liner first.
+- An ICP that is a demographic segment instead of a real person in a situation.
 - Invented metrics in examples: use `[X]` until real data exists.
