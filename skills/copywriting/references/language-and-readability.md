@@ -1,104 +1,75 @@
-# Language & Readability Rules
+# Language and readability rules
 
-## The Prime Directive
+Writing-time rules for persuasive copy. Measuring a finished draft (readability metrics, per-medium targets, the readability scorer) and the full plain-English substitution tables live in the `copy-editing` skill.
 
-Write the way people talk. Not the way people write reports.
+## The prime directive
 
-If you read your copy out loud and it sounds like a brochure, a press release, or a corporate memo — rewrite it. The bar is: could you say this over coffee to a friend and not sound weird?
+Write the way people talk, not the way people write reports. If the copy read aloud sounds like a brochure, a press release or a corporate memo, rewrite it. The bar: could you say this over coffee to a friend without sounding odd?
 
 ---
 
-## Readability Targets
+## Readability targets
 
 | Metric | Target | Why |
 |---|---|---|
-| Flesch-Kincaid Grade Level | 5–7 | Most Americans read at a Grade 7 level; writing below it removes friction |
-| Flesch Reading Ease | 60–70 | Higher = more readable; 60–70 is "standard" for a general audience |
-| Avg. sentence length | ≤14 words | Studies show 90%+ comprehension at 14 words; drops to 10% at 43 words |
-| Avg. word length | ≤5 characters | Shorter words process faster and feel more confident |
+| Flesch-Kincaid grade level | 5-7 for general audiences | Many adult readers are most comfortable around grade 7; writing below it removes friction |
+| Flesch reading ease | 60-70 or higher | 60-70 is "standard" for a general audience; higher is easier |
+| Average sentence length | 14 words or fewer | Widely cited readership research finds most readers understand 14-word sentences and comprehension falls steeply as sentences reach 40+ words |
+| Average word length | About 5 characters or fewer | Short words process faster and sound more confident |
 
-**Tools:** [Hemingway Editor](https://hemingwayapp.com) (free, paste your copy)
+These are heuristics, not standards. Technical or expert audiences tolerate higher grades; per-medium targets are in the `copy-editing` skill. A free check: paste the copy into Hemingway Editor.
 
 ---
 
-## Rule 1: Short Sentences
+## Rule 1: Short sentences
 
-One idea. One sentence. Period.
+One idea, one sentence.
 
 **Wrong:**
 > "Our team of experienced, certified, and award-winning landscape designers will come to your home and conduct a thorough assessment of your property before crafting a customized plan tailored specifically to your needs and budget."
 
 **Right:**
-> "We come to you. We assess your property. Then we build a plan — for your space, your budget, and your goals."
+> "We come to you. We assess your property. Then we build a plan for your space, your budget and your goals."
 
-**How to fix long sentences:**
-- Find the "and" — split it there
-- Find the "which" or "that" — often signals a new sentence
-- If a sentence has more than 2 commas, it's probably 2 sentences
-
----
-
-## Rule 2: Small Words Win
-
-Replace every polysyllabic word with the shortest word that means the same thing.
-
-| Replace This | With This |
-|---|---|
-| Utilize | Use |
-| Facilitate | Help |
-| Demonstrate | Show |
-| Commence / Initiate | Start |
-| Terminate | End |
-| Purchase | Buy |
-| Approximately | About |
-| Sufficient | Enough |
-| Implement | Do |
-| Subsequent | Next |
-| Endeavor | Try |
-| Leverage (as a verb) | Use |
-| Prioritize | Focus on |
-| Synergize | Work together |
-| Optimal | Best |
-| Ascertain | Find out |
-| Modification | Change |
-| Assistance | Help |
-| Inform | Tell |
-| Provide | Give |
-| Obtain | Get |
-| Require | Need |
-| Regarding | About |
+How to fix long sentences:
+- Find the "and"; split there.
+- Find the "which" or "that"; it often starts a new sentence.
+- More than 2 commas, or more than 3 conjunctions, usually means 2 sentences.
 
 ---
 
-## Rule 3: Empathy First — Enter Their World
+## Rule 2: Small words win
 
-Your reader does not care about you. They care about themselves. Your copy's job is to make them feel understood *before* you ask them to trust you.
+Use the shortest word that means the same thing: "use" not "utilize", "help" not "facilitate", "start" not "commence", "buy" not "purchase", "get" not "obtain", "about" not "regarding". The full substitution table is in the `copy-editing` skill.
 
-**Wrong (self-centered):**
-> "We are a family-owned landscaping company founded in 2009 with 50+ team members and over 500 completed projects…"
+---
 
-**Right (reader-centered):**
-> "You deserve an outdoor space that makes you proud to come home. Not a constant source of stress, embarrassment, or wasted weekends."
+## Rule 3: Empathy first; enter their world
 
-**The empathy formula:**
-> Start with what they're feeling → validate it → then introduce yourself.
+The reader cares about themselves, not about you. Make them feel understood before you ask them to trust you.
 
-**Lead sentence patterns that pass the empathy test:**
+**Wrong (self-centred):**
+> "We are a family-owned landscaping company founded in 2009 with 50+ team members and over 500 completed projects..."
+
+**Right (reader-centred):**
+> "You deserve an outdoor space that makes you proud to come home. Not a constant source of stress, embarrassment or wasted weekends."
+
+The empathy formula: start with what they feel, validate it, then introduce yourself.
+
+Opening patterns that pass the empathy test:
 - "You've been [struggling with X] long enough."
-- "Most [avatar] tell us the same thing: [their exact problem in their words]."
+- "Most [reader type] tell us the same thing: [their exact problem in their words]."
 - "If you've ever [painful situation], you know exactly how frustrating it is."
 - "There's nothing worse than [specific relatable pain]."
 - "You work hard. You shouldn't have to [painful thing] on top of it."
 
 ---
 
-## Rule 4: Specificity = Credibility
+## Rule 4: Specificity equals credibility
 
-Vague copy triggers skepticism. Specific copy triggers belief.
+Vague copy triggers skepticism; specific copy triggers belief. Round numbers and generic phrases feel like marketing; precise details feel like truth. Use only real figures.
 
-The brain is wired to trust specifics. Round numbers and generic phrases feel like marketing. Odd numbers and precise details feel like truth.
-
-| ❌ Vague (weak) | ✅ Specific (strong) |
+| Vague (weak) | Specific (strong) |
 |---|---|
 | "Fast results" | "See results in 7 days or less" |
 | "Many happy customers" | "487 five-star Google reviews" |
@@ -107,126 +78,112 @@ The brain is wired to trust specifics. Round numbers and generic phrases feel li
 | "High quality materials" | "Built with commercial-grade bluestone rated for 40+ years" |
 | "Trusted by businesses" | "Trusted by 230 Portland-area businesses since 2009" |
 | "Quick turnaround" | "Most jobs completed within 72 hours of approval" |
-| "Satisfaction guaranteed" | "100% money back within 30 days — no questions asked" |
+| "Satisfaction guaranteed" | "100% money back within 30 days, no questions asked" |
 
-**The specificity test:** Read your claim. Could it appear in any competitor's brochure? If yes, make it more specific.
-
----
-
-## Rule 5: Use Their Language — Not Yours
-
-The best copy uses the exact words your customer uses to describe their problem.
-
-**How to find their language:**
-- Read Amazon/Yelp/Google reviews for your category
-- Mine Reddit threads where your avatar asks for help
-- Review support tickets and chat logs
-- Read survey responses word-for-word
-- Listen to sales call recordings and write down their phrases
-
-**What to look for:**
-- The specific word they use for the problem ("patchy," "yellow," "dead," "embarrassing")
-- The metaphors they reach for ("looks like a jungle," "just gave up")
-- The emotion they express ("embarrassed," "fed up," "wasted so much money")
-- What they wish existed ("I just want someone I can trust")
-
-**Example — lawn care:**
-- They say: "my lawn looks patchy and embarrassing"
-- You write: "Is your lawn patchy and embarrassing?" (not: "Is your lawn aesthetically suboptimal?")
+The specificity test: could this claim appear in any competitor's brochure? If yes, make it more specific.
 
 ---
 
-## Rule 6: Active Voice Over Passive
+## Rule 5: Use their language, not yours
 
-Active voice is shorter, clearer, and more confident.
+The best copy uses the exact words customers use for their problem. Collecting those words (sources, tagging, verbatim rules) is covered in the `positioning-messaging` skill (`references/voice-of-customer.md`). While writing, look for:
 
-| ❌ Passive | ✅ Active |
+- The specific word they use for the problem ("patchy", "yellow", "dead", "embarrassing").
+- The metaphors they reach for ("looks like a jungle", "just gave up").
+- The emotion they express ("embarrassed", "fed up", "wasted so much money").
+- What they wish existed ("I just want someone I can trust").
+
+Example: they say "my lawn looks patchy and embarrassing"; you write "Is your lawn patchy and embarrassing?", not "Is your lawn aesthetically suboptimal?". Map internal terms to the customer's public terms.
+
+---
+
+## Rule 6: Active voice
+
+Active voice is shorter, clearer and more confident.
+
+| Passive | Active |
 |---|---|
 | "Your lawn will be transformed by our team" | "Our team transforms your lawn" |
 | "Results can be seen within 7 days" | "See results in 7 days" |
 | "A free quote will be provided" | "We give you a free quote" |
-| "It is recommended that you…" | "We recommend you…" |
+| "It is recommended that you..." | "We recommend you..." |
 
-**How to spot passive voice:** If you can add "by zombies" to the sentence and it makes grammatical sense, it's passive.
-> "Your lawn will be transformed by zombies." → passive. Fix it.
+The "by zombies" test: if you can add "by zombies" and the sentence still makes grammatical sense, it is passive. "Your lawn will be transformed by zombies." Fix it.
 
 ---
 
-## Rule 7: Formatting for Scannability
+## Rule 7: Format for scanning
 
 People scan before they read. Give them entry points.
 
-- **Short paragraphs.** 1–3 sentences. Never more than 5 lines of text in a block.
-- **Subheadings every 150–200 words** — written as benefits, not labels
-- **Bullet points** for lists of 3+ items — each bullet starts with a verb or benefit
-- **Bold key phrases** — the scan should tell the basic story
-- **White space** — is not wasted space. It's breathing room that helps comprehension.
-- **No full justification** — left-aligned text is easier to read
+- **Short paragraphs**: 1-3 sentences; never more than 5 lines in a block.
+- **Subheadings every 150-200 words**, written as benefits, not labels.
+- **Bullets** for lists of 3+ items; each starts with a verb or benefit, and not all with the same word.
+- **Bold key phrases**: the scan alone should tell the basic story.
+- **White space** is breathing room that helps comprehension.
+- **Left-aligned**, never fully justified.
+- **Mobile**: paragraphs of about 3 lines at most, CTA visible without scrolling, tap targets at least 44x44 px, noticeably less copy than on desktop.
 
 ---
 
-## Rule 8: Eliminate Filler Phrases
+## Rule 8: Cut filler and empty claims
 
-These words add length but subtract clarity. Cut them ruthlessly.
+Filler adds length and removes clarity: "in order to" becomes "to", "due to the fact that" becomes "because", "it is important to note that" goes entirely (just say the thing). Full filler table: `copy-editing` skill.
 
-| Filler | Replacement |
+Empty claims are worse than filler, because readers discount them and everything near them:
+
+| Empty claim | Instead |
 |---|---|
-| "In order to" | "To" |
-| "Due to the fact that" | "Because" |
-| "At this point in time" | "Now" |
-| "In the event that" | "If" |
-| "For the purpose of" | "To" |
-| "It is important to note that" | (just say the thing) |
-| "As previously mentioned" | (just say it again or cut it) |
-| "The fact that" | (restructure the sentence) |
-| "Needless to say" | (if needless to say — don't say it) |
-| "We are committed to excellence" | (prove it with specifics instead) |
-| "We are passionate about" | (nobody believes this) |
-| "Best in class" | (prove it with a real claim) |
-| "World-class" | (same — prove it) |
+| "We are committed to excellence" | Prove it with specifics |
+| "We are passionate about..." | Cut it; nobody believes it |
+| "Best in class", "world-class" | Make a real, checkable claim |
 
 ---
 
-## Rule 9: Lead with "You," Not "We"
+## Rule 9: Lead with "you", not "we"
 
-Count how many times your copy says "we" vs. "you."
+Count the "we/our" and the "you/your". Aim for at least 3 "you" for every "we", and convert "we" to "you" wherever possible.
 
-Every "we" should be converted to a "you" wherever possible.
-
-| ❌ We-focused | ✅ You-focused |
+| We-focused | You-focused |
 |---|---|
 | "We offer free consultations" | "You get a free consultation" |
 | "We have 15 years of experience" | "You get 15 years of expertise working for your property" |
 | "We are proud to serve Portland" | "Portland homeowners have trusted us for 15 years" |
-| "We guarantee our work" | "Your satisfaction is guaranteed — or we redo it free" |
+| "We guarantee our work" | "Your satisfaction is guaranteed, or we redo it free" |
 
 ---
 
-## Rule 10: The Rhythm Test
+## Rule 10: Rhythm
 
-Good copy has rhythm. Vary your sentence length intentionally.
+Vary sentence length on purpose.
 
 Short sentences hit hard.
 
 Slightly longer ones give context and let the idea breathe before you land the next point.
 
-Short again. Boom.
+Short again.
 
-This variation keeps the reader moving forward. Flat sentences all the same length — like this one, which is twenty words long and keeps going past where it should have stopped — put people to sleep.
-
-Read your copy out loud. Where you trip up is where the reader will tune out. Fix those spots.
+Flat sentences all the same length, like this one, which is twenty words long and keeps going past where it should stop, put people to sleep. Read the copy aloud. Where you trip is where the reader tunes out.
 
 ---
 
-## Rule 11: Eliminate AI-isms
+## Rule 11: Confident, not hedged
 
-These patterns instantly mark copy as AI-generated. Cut them unless the brand voice explicitly requires one.
+- Lead with value, not qualifications.
+- Cut "very", "really", "almost".
+- No exclamation points.
 
-**Explanatory constructions:**
-- "Here's" / "Here's what" as sentence starters
+---
+
+## Rule 12: AI-ism blocklist
+
+These patterns mark copy as machine-written. Cut them unless the brand voice guide explicitly requires one. Deeper detection and rewriting: `ai-writing-patterns-and-humanizing` skill, if installed.
+
+**Stock openers and explanatory constructions:**
+- "Here's" / "Here's what" / "Here's the thing" as sentence starters
 - "Let me show you" / "Let me explain"
-- "Notice" / "See this" / "Now let's" (false transitions)
-- "The key thing to understand is…" / "What's interesting is…"
+- "The key thing to understand is..." / "What's interesting is..."
+- "Notice" / "See this" / "Now let's" as false transitions
 
 **Over-comparison patterns:**
 - "That's X, not Y" / "This isn't X. This is Y."
@@ -240,30 +197,32 @@ These patterns instantly mark copy as AI-generated. Cut them unless the brand vo
 - "Unlock the power of", "harness the potential of", "unleash"
 
 **Structural tells:**
-- Rhetorical-question hooks: "Have you ever wondered…?" / "Imagine this…" → jump directly into a specific example instead
-- Hedge phrases: "It's worth noting that…" → state it directly
-- Perfect sequencing: "Firstly… secondly… finally…" → weave into narrative
-- Journey clichés: "Let's dive into…" → just start
-- "Not only X but also Y" used repeatedly → split into two sentences
-- Artificial emphasis: "And here's the kicker…" → state the insight
+- Rhetorical-question hooks ("Have you ever wondered...?", "Imagine this...") instead of a specific example; jump straight to the example.
+- Hedge phrases ("It's worth noting that..."); state it directly.
+- Mechanical sequencing ("Firstly... secondly... finally..."); weave it into the narrative.
+- Journey cliches ("Let's dive into..."); just start.
+- "Not only X but also Y" used repeatedly; split into two sentences.
+- Artificial emphasis ("And here's the kicker..."); state the insight.
+- Filler transitions between every paragraph.
 
-**Em dashes:** use sparingly. If a comma or period works without losing meaning, use that. Multiple em dashes per paragraph is almost never justified and reads as AI-generated.
+**Em dashes:** use sparingly, never as the default connector. If a comma or period works without losing meaning, use that. Several em dashes per paragraph reads as machine-written.
 
-**Label-style headers in deliverables:** never structure output as "BOTTOM LINE:", "CONTEXT:", "FINAL COPY:" — write naturally.
+**Label-style headers in deliverables:** never structure output as "BOTTOM LINE:", "CONTEXT:", "FINAL COPY:". Write naturally.
 
 ---
 
-## Quick Diagnostic — Warning Signs in Copy
+## Quick diagnostic: warning signs
 
 If you see any of these, the copy needs work:
 
-- ❌ Opens with "We are…" or "Our company…"
-- ❌ Has a sentence longer than 25 words
-- ❌ Uses the word "leverage" as a verb
-- ❌ Claims to be "best in class" or "world-class" without proof
-- ❌ Bullet points all start with the same word
-- ❌ Zero numbers or statistics
-- ❌ No testimonials or social proof
-- ❌ More "we/our" than "you/your"
-- ❌ No clear single CTA at the end
-- ❌ Would make zero sense to someone outside your industry
+- Opens with "We are..." or "Our company..."
+- A sentence longer than 25 words
+- "Leverage" used as a verb
+- Claims "best in class" or "world-class" without proof
+- Bullet points that all start with the same word
+- Zero numbers or statistics
+- No testimonials or social proof
+- More "we/our" than "you/your"
+- No single clear CTA at the end
+- Would make no sense to someone outside the industry
+- Exclamation points

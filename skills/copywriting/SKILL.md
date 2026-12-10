@@ -1,178 +1,209 @@
 ---
 name: copywriting
-description: Write persuasive, high-converting copy for any format — ads, sales pages, emails, headlines, product descriptions, CTAs, and social posts. Applies awareness-stage targeting (Eugene Schwartz), Voice-of-Customer research, proven frameworks (AIDA, PAS, PASTOR, BAB, FAB, 4Ps, TIMER, Hormozi Value Equation), psychological triggers with ethical guardrails, readability rules, and a pre-flight checklist. Use when asked to write, rewrite, improve, or review any marketing or sales copy. Triggers on "write copy", "headline", "CTA", "sales page", "ad copy", "email copy", "product description", "value prop", "persuasive writing". For full landing pages use landing-page-copy; for editing existing drafts use copy-editing; for interface text use ux-writing.
+description: >-
+  Write, rewrite or review persuasive marketing and sales copy for a single asset:
+  ads, sales copy, emails and subject lines, headlines, subheadlines, CTAs, product
+  descriptions, social posts, lead-gen and cold-outreach messages, and individual
+  sections of homepage, pricing, feature or about pages. Applies customer-language
+  research, Schwartz awareness levels, framework selection (AIDA, PAS, PASTOR, BAB,
+  FAB, 4Ps, TIMER, Hormozi value equation), headline formulas, proof, objection
+  handling, urgency and persuasion ethics, language rules with an AI-ism
+  blocklist, testing basics and a pre-flight checklist. Triggers on "write copy",
+  "headline", "CTA", "ad copy", "email copy", "product description", "value prop
+  copy", "persuasive writing", "cold email". For whole pages of any type (landing,
+  home, pricing, sales, about) use landing-page-copy; for positioning use
+  positioning-messaging; for editing or scoring a draft use copy-editing; for brand
+  voice and stories use brand-voice; for interface text use ux-writing.
 ---
 
 # Copywriting
 
-Copywriting is strategic writing designed to move someone toward a decision — not creative writing. Research before writing, framework before words, checklist before publishing.
+Copywriting moves one reader toward one decision. Research and structure decide the result more than wordsmithing: research before writing, framework before words, checklist before publishing.
 
-> Great copy is never written. It's discovered. Find the words your buyer already uses — then play them back.
+> Great copy is discovered, not written. Find the words your buyer already uses, then play them back.
 
-## Core Principles
+## Core rules (ordered by importance)
 
-1. **Positioning comes first.** If the positioning is wrong, no copy will save it (see `positioning-messaging` skill).
-2. **Clarity over cleverness.** If a reader has to think about what you mean, you've lost them. Plain language wins almost every A/B test.
-3. **Benefits over features.** Features describe the product; benefits describe the customer's life after buying. Lead with the outcome.
-4. **Specificity over vagueness.** "Cut your reporting from 4 hours to 15 minutes" beats "save time." Exact numbers = credibility; round numbers = skepticism.
-5. **Customer language over company language.** Extract copy from Voice-of-Customer research; don't invent it.
-6. **One CTA per piece.** Multiple asks dilute attention. Every piece of copy has one job.
-7. **Honest over sensational.** Never fabricate statistics, testimonials, or urgency. Persuasion becomes manipulation the moment copy bypasses informed choice by distorting reality.
+1. **Positioning comes first.** If the positioning is wrong, no copy saves it. When the problem is what to say rather than how to say it, use `positioning-messaging`.
+2. **Clarity beats cleverness.** If clear and creative conflict, choose clear. One job per sentence, one idea per section. Puns and humour only when clarity is free.
+3. **Specific beats vague.** "Cut weekly reporting from 4 hours to 15 minutes" beats "Save time on your workflow". Exact numbers read as credible; use only real ones.
+4. **Customer's words, not company language.** Mirror phrases from reviews, tickets, calls and forums. Never invent them.
+5. **Reader-first.** Open on the reader's problem or outcome, never "We..." or the company name. Keep "you" well ahead of "we" (aim for at least 3:1).
+6. **Benefits over features.** Feature, then benefit, then outcome, bridged with "which means...". Write at the "so what" level.
+7. **Copy channels existing desire; it does not create it.** Find the desire the reader already has and intensify it.
+8. **One primary action.** One CTA per piece (per section on long pages, always the same action). Multiple asks dilute attention.
+9. **Proof over claims.** Every claim needs evidence nearby. After a bold claim, the next line answers "prove it".
+10. **Preempt objections** before the final CTA; do not wait for them.
+11. **Honest over sensational.** No fabricated statistics, testimonials, guarantees, urgency or "early signals". Persuasion becomes manipulation when it bypasses informed choice by distorting reality.
+12. **Direct and confident.** Lead with value, not qualifications; cut "very", "really", "almost"; no exclamation points. Read it aloud: if nobody would say it, rewrite.
 
 ## Workflow
 
-### Step 1 — Gather context (required before writing)
+### 1. Gather context
 
-Check for existing product/brand context first (`.claude/product-marketing-context.md`, `CLAUDE.md`, brand guidelines, prior messaging). Then establish — asking the user for whatever is missing:
+Check for existing product and brand context first (product-marketing context docs, the project CLAUDE.md, brand guidelines, prior messaging). A brand voice guide overrides the general voice rules here. Ask only for what is missing; otherwise state assumptions and proceed.
 
-- **The one reader**: Who exactly is this for? One specific person, not a demographic range. What keeps them up at night? What have they tried that failed? What's their dream outcome? What objection will they raise before buying?
-- **Awareness stage**: Unaware → Problem Aware → Solution Aware → Product Aware → Most Aware (see `references/frameworks.md`). Cold traffic ≈ stages 1–2, warm ≈ 3–4, hot ≈ 5.
-- **The objective**: What belief, feeling, or action must change? What's the ONE action you want them to take?
-- **The format**: Ad, page, email, description, script — and channel constraints.
-- **Proof available**: numbers, testimonials, case studies, credentials.
+- **The one reader**: one specific person, not a demographic range. Their problem, what they already tried, their dream outcome, the objection they will raise.
+- **Awareness and traffic source**: what the reader saw or knows before this piece (step 3).
+- **The one action**: the primary action and any secondary one; what belief, feeling or action must change.
+- **Format and channel**: ad, page, email, description, script, outreach; length and channel limits.
+- **Offer and proof**: differentiation, key transformation, real numbers, testimonials, case studies, credentials.
 
-**Voice-of-Customer research** — if any of these exist, mine them for exact phrases before writing: support tickets, sales call recordings, reviews (yours *and* competitors'), user interviews, Reddit/forum threads. Build a message bank:
+Brief-lock mode (optional): if the user asks for a formal brief, summarise goal, audience, value proposition, CTA, awareness level and assumptions, then wait for confirmation. Do not require it for every request.
 
-| Theme | Verbatim quote | Source | Use in |
+### 2. Collect customer language first
+
+Never write cold. Collect customer language before drafting, then copy it and tighten it, keeping their nouns and verbs. Keep a message bank that maps each verbatim quote to where it gets used: pain to the headline, outcome to the subheadline, objection to the FAQ or objection section. Best sources: support tickets and chat logs, sales-call recordings, reviews (competitors' negative reviews too), forums and community threads, survey answers. Sources, tagging, verbatim rules, the gold-phrase test and the VoC brief live in `positioning-messaging` (its `references/voice-of-customer.md`).
+
+Never invent customer language, statistics, testimonials or guarantees. Where proof is missing, insert a visible placeholder such as `[PROOF NEEDED: metric]`.
+
+### 3. Set the awareness level
+
+Match the message to where the reader is, not where you want them to be (Eugene Schwartz). Most copy fails by targeting the wrong level. Less aware means longer copy.
+
+| Level | Reader knows | Lead with | Copy's job |
 |---|---|---|---|
-| Pain | "Spending 3 hours/day on reports" | Support ticket | Headline |
-| Outcome | "Just want it done in 5 minutes" | G2 review | Subhead |
-| Objection | "Too complicated to set up" | Competitor review | FAQ / objection section |
+| Unaware | Not that they have a problem | Story, surprising fact, question naming a symptom | Make the problem visible; educate, do not sell |
+| Problem-aware | The pain, not the fix | Their pain in their words, then "a better way exists" | Show the cost of inaction; name the solution category |
+| Solution-aware | Fixes exist, not yours | Mechanism, case study, proof | Differentiate with proof |
+| Product-aware | You, but has not bought | Offer, guarantee, bonuses, proof | Remove the last objections; stack value |
+| Most-aware | Ready, needs a nudge | Price, deal, deadline, CTA | Close; get out of the way |
 
-### Step 2 — Pick the framework
+Traffic temperature: cold (paid ads, cold social) is usually unaware to problem-aware, so open with the problem or a story, never the product. Warm (email list, podcast, blog) is solution- to product-aware, so open with proof and differentiation. Hot (retargeting, sales follow-up, checkout) is most-aware, so open with the deal and guarantee. Per-level rules and examples: `references/frameworks.md`.
 
-| Writing... | Use |
+### 4. Pick the framework
+
+| Situation | Framework |
 |---|---|
-| Cold ad / social post | PAS |
-| Landing page / general purpose | AIDA |
-| Long-form sales page / VSL | PASTOR or 4Ps |
-| Short, space-constrained copy | BAB |
-| Product bullets / technical audience | FAB |
-| Testimonial / case study | BAB |
-| Offer description | TIMER lever mapping |
-| Executive memo / stakeholder update | BLUF (bottom line up front) |
-| Quality review of any copy | 4 C's + pre-flight checklist |
+| Unaware reader | Story hook or micro-story; educate, no selling |
+| Problem-aware reader, obvious pain: short ad, social post, email, retargeting | PAS |
+| Landing page, ad, long email, product launch, general purpose | AIDA |
+| Long sales page, webinar, VSL; complex offer for a cold audience | PASTOR |
+| High-ticket offer that needs proof built up; or an ad under ~100 words | 4Ps |
+| Case study, testimonial, transformation; short space-constrained copy | BAB |
+| Product bullets, descriptions, comparisons, technical readers | FAB |
+| Nurture email sequence, brand narrative | Star-Story-Solution |
+| Any offer description | TIMER levers plus value-equation audit |
+| Executive memo, stakeholder update | BLUF (bottom line up front) |
+| Quick quality check of a draft | 4 C's |
 
-Full framework details with examples: `references/frameworks.md`
+Templates, examples, the direct-response architecture and the "so what" ladder: `references/frameworks.md`.
 
-Match mechanism to the reader's state — this is what separates copy that converts from pretty prose:
+Match the mechanism to the reader's state:
 
-- **Anxious** → emphasize safety, certainty, support
-- **Frustrated** → emphasize relief and speed
-- **Aspirational** → emphasize identity, status, progress
-- **Skeptical** → emphasize proof, transparency, specificity; more evidence, less flourish
+- **Anxious**: safety, certainty, support.
+- **Frustrated**: relief and speed.
+- **Aspirational**: identity, status, progress.
+- **Skeptical**: proof, transparency, specificity; more evidence, less flourish.
 
-Every major block of copy should have a psychological job you can name (agitation, proof, identity, relief, objection removal). If a block has no job, cut it.
+Every block of copy needs a psychological job you can name (agitation, proof, identity, relief, objection removal). If a block has no job, cut it.
 
-### Step 3 — Write the headline first
+### 5. Write the headline first
 
-Spend 50% of your effort here — 80% of readers read only the headline. A headline's only job is to earn the next line.
+Spend about half your effort here: far more people read the headline than the body. Its one job is to earn the next line.
 
-Every strong headline has ≥2 of the **4 U's**: Useful, Urgent, Unique, Ultra-specific.
+- One core message, specific, benefit-led, front-loaded. Roughly 6-12 words; under about 10 above the fold; about 60 characters for search-result titles.
+- At least 2 of the 4 U's: Useful, Urgent, Unique, Ultra-specific.
+- Match the ad, email or link that brought the reader.
+- Avoid puns nobody gets, questions the reader would answer "no" to, leading with the company name.
+- Write many variants (aim for about 25), shortlist 2-3 with a one-line rationale each. Headlines are the first thing to test.
 
-Top formulas (more in `references/frameworks.md`):
+Formulas, subheadlines and the headline checklist: `references/headlines-and-ctas.md`. Deeper headline, hook and tagline work: `headlines-hooks-and-taglines` (if installed).
 
-| Formula | Example |
-|---|---|
-| How to [outcome] without [pain/objection] | "How to deploy faster without complex configs" |
-| Get [result] in [timeframe] | "Get 100 leads in 30 days" |
-| The [category] for [audience] | "The analytics platform for indie founders" |
-| Question implying the problem | "Still wasting 10 hours/week on manual invoicing?" |
-| From [bad] to [good] in [time] | "From spreadsheet chaos to automated reports in 15 minutes" |
-| Number list | "7 landing page mistakes killing your conversions" |
-| Stop [pain]. Start [pleasure]. | "Stop chasing approvals. Start shipping." |
-| Warning | "Don't launch your page until you fix these 5 copy errors" |
-| Social proof hook | "How a 3-person agency closed $2M with cold email" |
-| Challenge | "What if you could double response rates without writing more emails?" |
+### 6. Write the body
 
-**Headline checklist:** Specific benefit? Audience implied? Curiosity or urgency? Under ~12 words? Could it stand alone? Write 3–5 variants — headline changes have the biggest A/B impact.
+Apply the framework structure, then:
 
-### Step 4 — Write the body
+- **Place proof at the resistance point**, where skepticism rises, not only at the end. Strongest first: named customer result with a metric, specific metric, independent statistic, named testimonial, volume, logos and awards, ratings. Discard generic praise. Match proof to the reader's industry and size.
+- **Answer objections before they become exit reasons**: in the FAQ, in testimonials that answer them, and just before the CTA.
+- **Layer 3-5 persuasion levers** where they do real work (social proof, authority, risk reversal, loss framing, reciprocity, reason-giving). If the copy reads engineered, strip levers back.
+- **Urgency and scarcity only when real**: dated deadline, stated capacity, cohort, early-bird with a true end date, the real cost of delay.
+- **Guarantees** state exact terms and the outcome covered; promise only what the business will honour.
 
-Apply the framework structure, then layer triggers where they do real work:
+Proof hierarchy, testimonials, objection table, urgency do/don't, price anchoring and the lever list: `references/proof-objections-and-persuasion.md`.
 
-| Trigger | How | Rule |
-|---|---|---|
-| Social proof | Exact numbers: "487 five-star reviews", named testimonials with results | Specific and attributed, or don't use it |
-| Scarcity / urgency | "3 spots left in April", "offer ends Friday" | Only when REAL — fake urgency destroys trust permanently |
-| Loss aversion | "Stop losing $X/month" — frame inaction as a cost | Ground the number in evidence |
-| Risk reversal | Guarantee, free trial, "no credit card required" | Place near the CTA |
-| Authority | Credentials, years, certifications | Relevant ones only |
-| Reciprocity | Give real value first (free tool, template, audit) | The gift must be genuinely useful |
+### 7. Apply the language rules
 
-**Place proof at the resistance point** — where skepticism rises, not just at the end. After every bold claim, the next line should answer "prove it."
+- Reading grade 5-7, average 14 words or fewer per sentence, one idea per sentence.
+- Small words: "use" not "utilize", "buy" not "purchase", "help" not "facilitate".
+- Active voice (the "by zombies" test).
+- Enter the reader's world before introducing yourself; more "you" than "we".
+- Their exact words, not industry jargon or internal terms.
+- Vary sentence rhythm and read it aloud; if it sounds like a brochure, rewrite.
+- No AI-isms or corporate filler: "leverage", "seamless", "delve", "game-changer", "unlock the power of", "Here's the thing", "It's worth noting".
 
-**Handle objections before they become exit reasons:**
+Rules with examples and the full AI-ism blocklist: `references/language-and-readability.md`.
 
-| Objection | Copy response |
-|---|---|
-| "Too expensive" | ROI: "Pays for itself in 2 weeks based on time saved" |
-| "Won't work for me" | Similar-customer case study |
-| "No time to implement" | "Setup takes 10 minutes. We guide you through it." |
-| "What if it doesn't work?" | Guarantee / risk reversal |
-| "Not ready now" | Real cost of waiting + low-friction first step |
+**Voice.** Fix formality and personality before drafting (casual, professional-friendly or formal; playful or serious; bold or understated; technical or accessible). Keep the voice consistent but vary intensity: headlines bolder, body clearer, CTAs action-oriented. Map internal terms to the customer's public terms. Defining or documenting a voice: `brand-voice`.
 
-Placement: FAQ section, testimonials that answer the objection, and immediately before the CTA.
+### 8. Write the CTA
 
-### Step 5 — Language rules (non-negotiable)
+One ask. Formula: action verb + what they get + friction reducer. "Start my free trial - no credit card required", "Get the complete checklist", "Book your free audit - takes 2 minutes".
 
-- **Grade 5–7 reading level** (Flesch-Kincaid). ≤14 words per sentence average — comprehension drops sharply above.
-- **Small words win**: "use" not "utilize", "buy" not "purchase", "help" not "facilitate".
-- **Active voice**: "We generate reports" not "reports are generated". ("By zombies" test: if you can append it, it's passive.)
-- **More "you" than "we"**: enter the reader's world before talking about yourself. Never open with "We are…"
-- **Their exact language** from VoC — not industry jargon, not your internal terms.
-- **Vary sentence rhythm.** Short sentences hit hard. Longer ones let an idea breathe. Read it aloud — if it sounds like a brochure, rewrite.
-- **No AI-isms or corporate speak**: no "leverage", "seamless", "delve", "game-changer", "unlock the power of", "Here's the thing", "It's worth noting". Full blocklist: `references/language-and-readability.md`.
+- Never Submit, Sign up, Click here, Send, Get started or Buy now. "Learn more" only for unaware readers.
+- Match commitment to temperature: cold "See how it works"; warm "Start free trial"; hot "Get instant access" or "See pricing".
+- First person ("Start my trial") often beats "your", mainly for warm readers; it can feel presumptuous to cold traffic. Test it.
+- A line under the button removes the last objection ("Cancel anytime", "Takes 2 minutes"). Only if true.
+- Place it after the value is explained; on long pages repeat the same action after each major section and after objection handling.
 
-### Step 6 — Write the CTA
+Rewrites, placement, the outreach CTA ladder and power words: `references/headlines-and-ctas.md`. Buttons inside a product: `ux-writing`.
 
-One ask. Always one.
+### 9. Check before delivery
 
-Formula: `[Action verb] + [specific outcome] + [friction reducer]`
+Run `references/preflight-checklist.md`. Core gates:
 
-- "Start My Free Trial — no credit card required"
-- "Get the Complete Checklist"
-- "Book Your Free Audit — takes 2 minutes"
-
-Rules:
-- Never "Submit", "Click here", "Learn more".
-- First person ("Start **My** Trial") tends to win for warm audiences; can feel presumptuous for cold traffic.
-- Match commitment to temperature — cold: "See How It Works"; warm: "Start Free Trial"; hot: "Get Instant Access".
-- Micro-copy underneath kills the last objection: "Cancel anytime."
-
-### Step 7 — Pre-flight checklist
-
-Run `references/preflight-checklist.md` before anything goes live. Core gates:
-
-- **Strategy**: one avatar, awareness stage matched, enters their existing conversation, one goal.
+- **Strategy**: one reader, awareness level matched, enters their existing conversation, one goal.
 - **Structure**: framework applied, headline has 2+ U's, no buried lede.
-- **Language**: grade ≤7, ≤14 words/sentence, sounds human aloud, more you than we.
+- **Language**: grade 7 or below, 14 words or fewer per sentence on average, sounds human aloud, more "you" than "we".
 - **Persuasion**: every claim specific and backed, urgency real, benefits not features.
 - **CTA**: one ask, verb-led, names the outcome.
-- **The competitor test**: if a competitor could swap their logo onto this copy, it's not differentiated enough.
+- **Competitor test**: if a competitor could swap their logo onto this copy, it is not differentiated enough.
 
-## Format-Specific Notes
+For a full editing pass (seven sweeps, readability scoring, weighted copy score, review report) use `copy-editing`. For AI-pattern cleanup in depth: `ai-writing-patterns-and-humanizing` (if installed).
 
-**Email subject lines** (determine ~47% of opens): under 50 characters, match the tone of what's inside, test preview text as a second headline. Formulas: curiosity gap ("I almost didn't send this…"), number ("3 headlines worth stealing"), benefit + timeframe, genuine last-chance.
+**Proactive flags** (raise without being asked): opens with "We" or the company name; vague value proposition ("the best platform for teams"); features without benefits; no social proof; weak CTA verbs; competing CTAs; walls of text; claims without evidence; fake urgency; ignoring mobile; never testing.
 
-**Product descriptions**: lead line = single most compelling benefit → sensory/outcome detail → benefits-first bullet list (`[Feature] that [advantage], so you [benefit]`) → one inline proof point → specific CTA. For a full spec-by-spec product breakdown, document specs precisely (dimensions, materials, warranty) and pair every feature with its function and value.
+## Formats and industries
 
-**A/B testing**: one variable at a time, hypothesis first ("If we change X, then Y, because Z — measured by M, success = threshold"), prioritize by ICE score (Impact × Confidence ÷ Effort), run to significance (~100+ conversions per variant), document learnings in a swipe file, iterate on winners.
+Per-format rules are in `references/formats-and-industries.md`:
 
-## Output Format
+- **Ads**: one promise that earns the click; the landing page headline repeats it.
+- **Email**: subject line under about 50 characters, matching the tone inside; preview text is a second headline.
+- **Product descriptions**: lead with the single most compelling benefit; bullets as "[feature] that [advantage], so you [benefit]".
+- **Social posts**: PAS or BAB, short lines, one ask.
+- **Cold outreach**: PAS, 2-3 sentences, under about 80 words, one low-friction ask, a real signal instead of personalization theater.
+- **Industry angles**: B2B SaaS, professional services, e-commerce/DTC, healthcare and legal, financial services.
 
-Deliver ready-to-use copy organized by its structure (not artificial labeled sections like "FINAL COPY:"). For headlines and CTAs, give 2–3 options with one-line rationale each. Briefly note framework choice and key decisions as conversational context — then the copy itself.
+Whole pages (section orders, hero formula, page-level proof placement, pricing, enterprise, launch, long-form sales and VSL blueprints): `landing-page-copy`. Press releases and specialty formats: `press-launch-and-specialty-copy` (if installed).
+
+## Testing
+
+One variable at a time, hypothesis first, duration and sample size set before launch, no early stopping. Test the headline first, then CTA text and placement, then proof. Priority list, ICE scoring and validation without traffic: `references/testing.md`.
+
+## Output format
+
+- Deliver copy organised by its structure (headline, subheadline, CTA, section heads, body, secondary CTAs), not artificial labels like "FINAL COPY:".
+- Give 2-3 options for headlines and CTAs, each with a one-line rationale, and a one-line principle note on each key choice.
+- Add page title and meta description when relevant.
+- Optionally tag elements by confidence: strong / test this / needs proof.
+- Note the framework choice and assumptions briefly, in prose, before the copy.
 
 ## References
 
-- `references/frameworks.md` — 5 Stages of Awareness, AIDA, PAS, PASTOR, BAB, FAB, 4Ps, TIMER, Hormozi Value Equation, 4 C's, framework selector
-- `references/language-and-readability.md` — readability targets, small-word swaps, filler elimination, AI-ism blocklist, empathy patterns
-- `references/preflight-checklist.md` — full scored go/no-go checklist
+| File | Use for |
+|---|---|
+| `references/frameworks.md` | Awareness levels in full, framework selector, AIDA, PAS, BAB, FAB and the "so what" ladder, 4Ps, PASTOR, Star-Story-Solution, micro-story, direct-response architecture, TIMER, value equation, BLUF, 4 C's, classic principles |
+| `references/headlines-and-ctas.md` | Headline rules, 4 U's, formulas, checklist, subheadlines, CTA rewrites and placement, outreach CTA ladder, power words |
+| `references/proof-objections-and-persuasion.md` | Proof hierarchy, testimonials, guarantees, objection copy, urgency, price anchoring, persuasion levers and ethics |
+| `references/language-and-readability.md` | Readability targets, writing-time language rules, AI-ism blocklist, warning signs |
+| `references/formats-and-industries.md` | Ads, email, product descriptions, social, cold outreach templates, industry angles |
+| `references/testing.md` | Test priority, hypothesis form, ICE, validation without traffic |
+| `references/preflight-checklist.md` | Scored go/no-go checklist |
 
-## Related Skills
+## Related skills
 
-- **copy-editing** — systematic multi-pass improvement of existing copy (use after drafting)
-- **landing-page-copy** — full page structure, section-by-section
-- **positioning-messaging** — when the problem is strategy (what to say), not wording
-- **brand-voice** — defining/preserving how the brand sounds
-- **ux-writing** — interface microcopy, where clarity beats persuasion
+- `positioning-messaging`: what to say (positioning, value proposition, messaging hierarchy, voice-of-customer research).
+- `landing-page-copy`: full page structure, section by section.
+- `copy-editing`: systematic improvement and scoring of existing copy (use after drafting).
+- `brand-voice`: how the brand sounds; founder and origin stories.
+- `ux-writing`: interface text, where clarity beats persuasion.
