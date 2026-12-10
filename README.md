@@ -182,7 +182,6 @@ Reference libraries for Next.js, Clerk and Supabase, macOS and Swift, Python and
 | [python-pyside-guides](skills/python-pyside-guides/SKILL.md) | Reference library for Python 3.13+, PySide 6 and QtQuick/QML 6.8 desktop development: development guide, dos and don'ts, and AI agent workflow. |
 | [design-specs](skills/design-specs/SKILL.md) | Library of design specifications for dashboards and landing pages in named styles (neobrutalist, elegant minimal, developer dark, warm human, editorial, tech SaaS premium, cinematic dark, playful geometric, Japanese minimalist, Swiss, retro-futurist), each with a brief prompt and an exhaustive specification split into parts, plus technique and prompting notes. |
 | [ai-instruction-templates](skills/ai-instruction-templates/SKILL.md) | Templates and examples for AI assistant instruction files: core principles, project configuration, MCP server documentation, common-mistakes file, CLAUDE.md memory examples, CLAUDE patterns and config-variable notes, and a set of .cursorrules files with their license. |
-| [myroomie-guides](skills/myroomie-guides/SKILL.md) | MyRoomie project knowledge: business logic, development guides for the Next.js 15 platform, architecture notes and the project's earlier CLAUDE.md memory. |
 
 ### dev-workflow
 

@@ -15,6 +15,10 @@
 - `ux-joy-audit` skill: a five-lens audit of pages and flows (comprehension, human copy and voice, onboarding, waiting states and micro-interactions, component fit), with references for dry-wit message pools and Iris UI component fit.
 - `socratic-method` skill: asks the user one open question at a time so they reach their own conclusion about a claim, plan, design or concept, answers directly when asked to, and closes with what changed and what is still open.
 
+### Removed
+
+- `myroomie-guides` skill and its listing in the `dev-guides` plugin. It held one private project's internal documentation and does not belong in a public marketplace.
+
 ### Changed
 
 - `generative-engine-optimization` absorbs a second GEO skill: AI crawler robots policy and llms.txt get their own references, platform notes are added, and blocking a training-only crawler (such as `GPTBot`) no longer counts as losing AI search visibility. The skill's `name` now matches its folder.

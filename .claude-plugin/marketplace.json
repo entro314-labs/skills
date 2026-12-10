@@ -215,8 +215,7 @@
         "./skills/macos-swift-guides",
         "./skills/python-pyside-guides",
         "./skills/design-specs",
-        "./skills/ai-instruction-templates",
-        "./skills/myroomie-guides"
+        "./skills/ai-instruction-templates"
       ],
       "agents": [
         "./agents/react-nextjs-expert.md",
