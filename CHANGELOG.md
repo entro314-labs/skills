@@ -18,6 +18,7 @@
 ### Removed
 
 - `myroomie-guides` skill and its listing in the `dev-guides` plugin. It held one private project's internal documentation and does not belong in a public marketplace.
+- MyRoomie-specific files from `drift-prevention-kit` (its project manifest, refactor plan and guide copy) and `clerk-supabase-guides` (`CLERK_INTEGRATION_GUIDE.md`, a project status report). The kit now ships one set of generic templates.
 
 ### Changed
 

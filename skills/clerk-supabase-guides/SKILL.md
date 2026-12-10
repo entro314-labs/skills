@@ -12,7 +12,6 @@ Read only the files relevant to the task; do not load the whole library. These f
 
 | File | Title | Lines |
 |---|---|---|
-| [references/CLERK_INTEGRATION_GUIDE.md](references/CLERK_INTEGRATION_GUIDE.md) | Clerk + Supabase Integration Guide | 206 |
 | [references/clerk-supabase-integration.md](references/clerk-supabase-integration.md) | Clerk + Supabase Integration Guide (August 2025) | 855 |
 | [references/clerk-supabase-security-audit.md](references/clerk-supabase-security-audit.md) | Clerk + Supabase Integration Security Audit Report | 319 |
 | [references/clerk_nextjs_reference.md](references/clerk_nextjs_reference.md) | Clerk Next.js Reference Guide | 1172 |
