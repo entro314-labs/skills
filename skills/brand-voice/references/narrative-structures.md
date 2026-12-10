@@ -15,7 +15,7 @@ Per point, run the "so what?" test: does it answer why this audience should care
 |---|---|---|
 | Major change, pivot | Hero's journey | Status quo, call to adventure, trials, victory, return with knowledge |
 | Recommendation, proposal | Problem-Solution-Benefit | Problem with stakes, recommendation with rationale, quantified benefit |
-| Launch, process change | Before-After-Bridge | Current painful state, improved state, the bridge |
+| Launch, process change | Before-After-Bridge | Current painful state, improved state, the bridge (for a single turning point inside a story, see the moment of change in storytelling-techniques.md) |
 | Executive, board, investor | Situation-Complication-Resolution | Context, what changed or what is at stake, path forward plus a named risk |
 
 Generic six-beat arc: hook, context, rising action (data points), climax (key insight), resolution (recommendation), CTA.

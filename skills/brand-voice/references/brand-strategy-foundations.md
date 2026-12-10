@@ -8,11 +8,9 @@ Voice should follow strategy. If these are undefined, define them before writing
 |---|---|
 | Purpose | One sentence on why the brand exists beyond profit |
 | Values | 4-5, each tied to an observable behavior |
-| Target audience | Ideal customer profile and jobs to be done |
-| Positioning | See template below |
+| Target audience | Ideal customer profile and jobs to be done (JTBD method: `positioning-messaging`) |
+| Positioning | Positioning statement and method: `positioning-messaging` |
 | Differentiation | Concrete, not vague ("ships in 24 hours", not "fast") |
-
-Positioning template: "For [customer] who [need], our [product] is a [category] that [benefit]. Unlike [competitor], we [differentiator] because [reasons]."
 
 ## Archetypes
 
@@ -37,13 +35,11 @@ Archetypes are a prompt for decisions, not a substitute for specific attributes 
 
 ## Brand narrative
 
-- Origin story elements: who founded it, why, obstacles overcome, vision, how it evolved.
-- Customer-as-hero journey: hero (customer's need), problem (current workaround), inciting insight (a reframing that creates urgency), brand's role (guide, not hero), transformation (proof through cases and testimonials).
-- Narrative arc: protagonist faces a challenge, stakes if nothing changes, proof, call to action placed inside the story.
+Origin story elements, the customer-as-hero journey and the narrative arc: [founder-story.md](founder-story.md).
 
 ## Guideline structure
 
-Purpose and values; positioning one-liner; story summary; voice, tone, avoid/preferred words; visual identity sections (logo, color, type, imagery). Visual specs apply the same decisions across surfaces; keep the verbal and visual guides consistent.
+Full brand book outline: [voice-guide-template.md](voice-guide-template.md), last section.
 
 ## Pitfall
 

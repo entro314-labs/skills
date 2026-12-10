@@ -52,19 +52,15 @@ Ask 10-15 questions in four groups:
 2. 3 core traits with practical meaning.
 3. 5-row tone spectrum (see voice-guide-template.md).
 4. Vocabulary: USE / AVOID / jargon level.
-5. Rhythm: sentences, paragraphs, openings, formatting.
+5. Rhythm: sentences, paragraphs, openings, formatting, transition fingerprints.
 6. 3 on-brand and 3 off-brand phrases with reasons.
 7. 3-5 DO and DON'T rules.
 
 Depth levels: quick (top 5 traits plus 3 do/don't rules), standard (full profile; default), deep (full profile plus 10 before/after rewrites plus a reusable writing-prompt template).
 
-## Quality bar (all five must pass)
+## Quality bar
 
-- Recognizable without a byline.
-- Actionable for a human or AI writer.
-- Differentiated from competitors.
-- Authentic.
-- Consistent across social, email and long-form.
+Check the profile against the six validation tests in `SKILL.md` (airport, actionable, consistency, audience, authenticity, differentiation). Samples can settle the first five; the audience test needs customer feedback, so mark it as pending when none is available.
 
 ## Maintenance
 
