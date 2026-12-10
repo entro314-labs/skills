@@ -8,8 +8,9 @@
 |---|---|
 | Visible labels | Every input has a programmatic label (`<label for>`), visible at all times |
 | Instructions | Rules and formats stated before the field (helper text), not only in placeholder |
-| Error identification | Say in text which field and what is wrong; not color or icon alone |
+| Error identification | Say in text which field and what is wrong; not color or icon alone. Pair color with text and an icon ("Error: Email required") |
 | Error suggestion | Offer the fix when known |
+| Read with the label | The error must make sense when a screen reader reads it together with the field label |
 | Association | Link error and helper text to the input with `aria-describedby`; mark invalid with `aria-invalid="true"` |
 | Announcement | On submit failure, move focus to an error summary or the first invalid field; status updates through a live region |
 | Required | Mark in text ("required"/"optional") plus `required`; not only a red asterisk |
@@ -26,16 +27,18 @@ These map to WCAG success criteria on labels or instructions, error identificati
 ### Names and links
 
 - Link text names the destination or action out of context: "Read our pricing FAQ", not "Click here" or repeated "Learn more".
+- Label every interactive element explicitly and so it stands alone: "Submit application", not "Submit".
 - Icon-only buttons need an accessible name: `aria-label="Close dialog"` (the name should contain any visible text label).
 - Decorative images: empty `alt=""`. Informative images: alt describes purpose, not appearance ("Chart: signups doubled in March").
 - Accessible name of a control should contain its visible label so voice-control users can say what they see.
 
 ### Text and reading
 
-- Short sentences, active voice, plain words, about grade 8 as a rule of thumb.
+- Short sentences, active voice, plain words; grade 7-8 for general audiences, 9-10 for professional tools, as a rule of thumb.
+- Text contrast at least 4.5:1 (WCAG AA for normal-size text).
 - Do not convey meaning only by color, position ("click the button on the right"), shape, or sound.
 - Do not use ALL CAPS in strings; use CSS if styling is needed.
-- Avoid ambiguous abbreviations; spell out on first use.
+- Avoid ambiguous abbreviations; spell out or define technical terms on first use.
 - Avoid text in images; if unavoidable, repeat it as real text.
 - Timed messages: do not auto-dismiss content users must read or act on.
 - Emoji and decorative symbols in strings are read aloud; use sparingly and never as the only meaning.
@@ -58,4 +61,4 @@ These map to WCAG success criteria on labels or instructions, error identificati
 
 Link example: write `"Read the {linkStart}privacy policy{linkEnd}."` as one string, not three.
 
-Repeated terms (see glossary) must be translated consistently; ship the glossary to translators.
+Repeated terms (see the glossary in [voice-tone-and-governance.md](voice-tone-and-governance.md)) must be translated consistently; ship the glossary to translators.

@@ -2,7 +2,7 @@
 
 ## Voice vs tone
 
-- **Voice** is the product's stable personality. Define 3-4 attributes, each with an anti-pattern.
+- **Voice** is the product's stable personality. Define 3-5 attributes, each with an anti-pattern. A voice chart maps each brand concept to an adjective and do/don't examples. Developing the voice from scratch belongs to `brand-voice`; this file covers applying it to UI text.
 - **Tone** is how voice flexes for the user's emotional state in a given moment.
 
 ### Voice attribute template
@@ -18,15 +18,13 @@ Replace with the product's own attributes; keep the "does not mean" column to pr
 
 ### Tone map
 
-| Context | Tone | Example |
-|---|---|---|
-| Success | Warm, brief | Changes saved |
-| Error | Calm, humble | We couldn't save your changes. Try again. |
-| Waiting | Reassuring | Importing your contacts. This usually takes about a minute. |
-| Warning | Serious | This will remove access for 12 people. |
-| Onboarding | Encouraging | You're all set. Start by creating a project. |
-| Empty | Inviting | No projects yet. Create your first one. |
-| Billing, security, health | Minimal personality | Your card was declined. Use a different card or contact your bank. |
+The tone-by-user-state table (frustrated, confused, confident, cautious, successful, waiting, empty, billing/security/health) is in [SKILL.md](../SKILL.md#voice-and-tone). Extra examples:
+
+| Context | Example |
+|---|---|
+| Error | We couldn't save your changes. Try again. |
+| Warning | This will remove access for 12 people. |
+| Onboarding | You're all set. Start by creating a project. |
 
 Tone must match stakes: when money, data, privacy, or safety is involved, drop humor and idiom.
 
@@ -47,7 +45,7 @@ Maintain a term list: preferred term, rejected variants, definition, where used.
 | Preferred | Rejected | Note |
 |---|---|---|
 | Log in (verb), Login (noun/adjective) | Sign in, Log-in | Choose one family and keep it |
-| Delete | Remove, Trash | Define whether permanent |
+| Delete | Remove, Trash | Delete = permanent; Remove = detach or reversible. Define and keep the split |
 | Workspace | Account, Org | One concept per word |
 
 Align glossary with API, docs, support macros, and marketing site names where users see both.
@@ -72,7 +70,7 @@ Document each recurring pattern once: template, variables, examples, when not to
 
 ## Marketing versus product copy
 
-CTA conversion tactics from landing pages do not transfer to in-product UI:
+CTA conversion tactics from landing pages do not transfer to in-product UI (persuasion technique lives in `copywriting`, marketing pages in `landing-page-copy`):
 - Urgency ("Limited time offer") and social proof ("Join 10,000+ users") only when true, specific, and appropriate to the context.
 - Do not use dark patterns: confirm-shaming ("No, I don't want to save money"), pre-checked consent, hidden costs, guilt-based decline buttons.
 - Friction-reducing microcopy near a conversion point is legitimate: reassure about cost, time, cancellation ("No credit card required", "Cancel anytime") only if true.

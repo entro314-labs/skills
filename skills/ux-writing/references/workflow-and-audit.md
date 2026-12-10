@@ -5,7 +5,7 @@
 | # | Stage | Do | Exit condition |
 |---|---|---|---|
 | 1 | Context and users | Identify the user goal on each screen, stress level, expertise, character limits, platform, channels | Scenario brief per screen |
-| 2 | Voice and tone | Define 3-4 voice principles with anti-patterns, tone per context, initial glossary | Before/after examples for success, error, empty |
+| 2 | Voice and tone | Define 3-5 voice principles with anti-patterns, tone per context, initial glossary | Before/after examples for success, error, empty |
 | 3 | Clarity and structure | Specific titles, verbs on buttons, sentence case, relative time where helpful, clear primary > secondary > tertiary action hierarchy | Redundant words cut, meaning intact |
 | 4 | Errors and recovery | For each error: what happened, why, what to do, support path | Top ~10 error states rewritten and validated with engineering |
 | 5 | Forms and validation | Labels, programmatic error association, visible rules, neutral tone | Highest-traffic form reviewed end to end |
@@ -39,6 +39,8 @@ After each rewrite check: comprehension, actionability, brevity, consistency, to
 9. Consistency with the design system
 10. Internationalization and localization risks
 
+Item 8 covers friction and proof inside product flows; full page-level conversion audits belong to `landing-page-copy`.
+
 Cluster findings as: clarity, hierarchy, trust, interaction, accessibility. Give each a severity (blocker / major / minor). Findings from a screenshot are hypotheses; no numeric thresholds apply, validate with analytics or testing when stakes are high.
 
 ## Audit output
@@ -50,6 +52,8 @@ Cluster findings as: clarity, hierarchy, trust, interaction, accessibility. Give
 | Location | Current copy | Problem | Suggested copy | Severity |
 |---|---|---|---|---|
 | Signup form, email field | "Invalid input" | Generic, no fix | "Enter a valid email address, like name@example.com" | Major |
+
+For string-only reviews (no screens), a compact table works: `current → issue → proposed → rationale`. Check each string for standalone clarity, consistent terminology, pattern conformance, tone-state match, benchmark lengths, accessibility.
 
 4. **Patterns to establish** per element type (errors, empty states, confirmations, buttons)
 5. **Quick wins** (highest impact, lowest effort)
@@ -72,4 +76,5 @@ Cluster findings as: clarity, hierarchy, trust, interaction, accessibility. Give
 - [ ] Essential info not only in tooltip, placeholder, color, or icon
 - [ ] Accessible names for icon-only controls; errors programmatically tied to fields
 - [ ] Strings whole, placeholdered, pluralizable, extractable
-- [ ] Tone fits the stakes
+- [ ] Tone fits the stakes and the user's state
+- [ ] Lengths within the benchmarks in [SKILL.md](../SKILL.md#benchmarks), or a reason to exceed them
